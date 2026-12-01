@@ -29,6 +29,10 @@ Python 3 (built-in libraries only, nothing to install)
 ```
 python travel_planner.py
 ```
+##sample output
+<img width="351" height="97" alt="Screenshot 2026-12-01 at 8 18 57 PM" src="https://github.com/user-attachments/assets/7bbcf4a4-5c7d-49f0-956c-850705bc19db" />
+
+
 
 ## Optional: Enable the AI Guide
 1. Get an API key from the Anthropic Console (console.anthropic.com).
